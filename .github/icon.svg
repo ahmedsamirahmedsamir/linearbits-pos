@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">A striped shop awning with a lit window</title>
+  <defs>
+    <linearGradient id="sky" x2=".74" y2="1">
+      <stop stop-color="#892e55"/><stop offset="1" stop-color="#2f163e"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffc8e2"/><stop offset="1" stop-color="#fb6293"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#sky)" stroke="#ffc8e2" stroke-width="2" stroke-opacity=".5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 42V33Q13 13 34 13H55M73 115H94Q115 115 115 94V85" fill="none" stroke="#ffc8e2" stroke-width="2" opacity=".25"/>
+    <rect x="27" y="45" width="74" height="56" rx="7" fill="url(#a)"/><rect x="37" y="65" width="24" height="23" rx="4" fill="#2f163e"/><rect x="70" y="65" width="20" height="36" rx="4" fill="#2f163e"/><path d="M43 78L50 71M51 81L55 77" fill="none" stroke="#8ff5ed" stroke-width="3"/><circle cx="75" cy="82" r="2" fill="#f7fcff"/><path d="M30 28H98L109 48Q108 66 91 57Q81 65 73 57Q64 65 55 57Q46 65 37 57Q19 66 19 48Z" fill="#f7fcff" stroke="#2f163e" stroke-width="4"/><path d="M30 28H44L37 48Q37 58 28 58Q19 58 19 48Z M57 28H71L73 48Q73 58 64 58Q55 58 55 48Z M84 28H98L109 48Q109 58 100 58Q91 58 91 48Z" fill="url(#a)"/><path d="M24 102H104" fill="none" stroke="#f7fcff" stroke-width="5"/><g transform="translate(106 20) scale(0.6)"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z" fill="#8ff5ed"/></g>
+  </g>
+</svg>
